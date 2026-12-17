@@ -14,17 +14,10 @@
     "announcement-bar": {
       "type": "announcement-bar",
       "blocks": {
-        "announcement_3jAbHm": {
-          "type": "announcement",
-          "settings": {
-            "text": "HOLIDAY SALE! 20% off everything through Dec. 15. No code needed, discount applied at checkout!",
-            "link": ""
-          }
-        },
         "announcement_MpWbpr": {
           "type": "announcement",
           "settings": {
-            "text": "Free US shipping on orders $250+ after discounts.",
+            "text": "Free US shipping on orders $150+",
             "link": ""
           }
         },
@@ -37,7 +30,6 @@
         }
       },
       "block_order": [
-        "announcement_3jAbHm",
         "announcement_MpWbpr",
         "announcement_gbeVhg"
       ],

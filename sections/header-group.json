@@ -20,18 +20,10 @@
             "text": "Free US shipping on orders $150+",
             "link": ""
           }
-        },
-        "announcement_gbeVhg": {
-          "type": "announcement",
-          "settings": {
-            "text": "Please allow 5-10 business days before shipping your orders for the holiday sale",
-            "link": ""
-          }
         }
       },
       "block_order": [
-        "announcement_MpWbpr",
-        "announcement_gbeVhg"
+        "announcement_MpWbpr"
       ],
       "settings": {
         "color_scheme": "accent-1",
